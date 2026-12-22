@@ -4,6 +4,9 @@
       "placements": [
         {
           "id": "return_to_menu"
+        },
+        {
+          "id": "level_completed"
         }
       ]
     }
